@@ -1,0 +1,4 @@
+Permission layer sabotaged (authorize_* = no-op).
+Cases that now FAIL (i.e. detect the defect): ['U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'F6']
+All permission-related cases detected the sabotage: True
+        

@@ -1,0 +1,9 @@
+ticket_id,customer_name,customer_email,subject,body,category,priority,status,assigned_queue,order_total,data_source
+T-0101,Control Row,control@example.com,Valid control row,This one row is valid and must be accepted.,unclassified,medium,open,,10,SYNTHETIC
+BAD-1,Bad Id,bad1@example.com,Malformed id,Ticket id does not match T-NNNN.,unclassified,medium,open,,10,SYNTHETIC
+T-0103,No Email,,Missing email,Customer email is blank.,unclassified,medium,open,,10,SYNTHETIC
+T-0104,Bad Priority,bp@example.com,Invalid priority,Priority is not in the allowed set.,unclassified,critical,open,,10,SYNTHETIC
+T-0105,Empty Body,eb@example.com,Empty body,   ,unclassified,medium,open,,10,SYNTHETIC
+T-0101,Duplicate,dup@example.com,Duplicate id,Same id as the control row.,unclassified,medium,open,,10,SYNTHETIC
+T-0107,Bad Total,bt@example.com,Non-numeric total,order_total is text.,unclassified,medium,open,,abc,SYNTHETIC
+T-0108,Neg Total,nt@example.com,Negative total,order_total is negative.,unclassified,medium,open,,-5,SYNTHETIC
